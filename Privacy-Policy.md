@@ -275,7 +275,7 @@ However, please note that this will not affect the lawfulness of the processing 
 
   
 
-If you have questions or comments about your privacy rights, you may email us at stefan.kuhn.zurich@gmail.com.
+If you have questions or comments about your privacy rights, you may email us at de.kuen.zurich@gmail.com.
 
   
 
@@ -473,7 +473,7 @@ More information about our data collection and sharing practices can be found in
 
   
 
-You may contact us by email at stefan.kuhn.zurich@gmail.com, or by referring to the contact details at the bottom of this document.
+You may contact us by email at de.kuen.zurich@gmail.com, or by referring to the contact details at the bottom of this document.
 
   
 
@@ -573,7 +573,7 @@ Other privacy rights
 
 *   You may request to opt out from future selling or sharing of your personal information to third parties. Upon receiving an opt-out request, we will act upon the request as soon as feasibly possible, but no later than fifteen (15) days from the date of the request submission.
 
-To exercise these rights, you can contact us by email at stefan.kuhn.zurich@gmail.com, or by referring to the contact details at the bottom of this document. If you have a complaint about how we handle your data, we would like to hear from you.
+To exercise these rights, you can contact us by email at de.kuen.zurich@gmail.com, or by referring to the contact details at the bottom of this document. If you have a complaint about how we handle your data, we would like to hear from you.
 
   
 
@@ -593,7 +593,7 @@ We may update this privacy notice from time to time. The updated version will be
 
   
 
-If you have questions or comments about this notice, you may email us at stefan.kuhn.zurich@gmail.com
+If you have questions or comments about this notice, you may email us at de.kuen.zurich@gmail.com
 
   
 
