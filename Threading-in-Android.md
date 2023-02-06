@@ -11,6 +11,7 @@ Possibly the right solution.
 ## Update UI with
 
 ... (list options) Looper, Handler
+* View.post(Runnable runnable)
 
 ## Links
 * https://www.androiddesignpatterns.com/2013/01/inner-class-handler-memory-leak.html
