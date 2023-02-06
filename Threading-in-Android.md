@@ -8,10 +8,11 @@ Tried having a service to listen to the sensor events, seemed overkill just for 
 # HandlerThread and Handler
 Possibly the right solution.
 
-## Update UI with
+## Update UI or send to other threads with
 
 ... (list options) Looper, Handler
-* View.post(Runnable runnable)
+* view.post(Runnable runnable)
+* handler.handleMessage(Message message) : S
 
 ## Links
 * https://www.androiddesignpatterns.com/2013/01/inner-class-handler-memory-leak.html
