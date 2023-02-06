@@ -11,8 +11,8 @@ Possibly the right solution.
 ## Update UI or send to other threads with
 
 ... (list options) Looper, Handler
-* view.post(Runnable runnable)
-* handler.handleMessage(Message message) : S
+* view.post(Runnable runnable) : Update view in main thread from background thread
+* handler.handleMessage(Message message) : Send to other thread
 
 ## Links
 * https://www.androiddesignpatterns.com/2013/01/inner-class-handler-memory-leak.html
